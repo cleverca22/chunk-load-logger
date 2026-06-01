@@ -1,0 +1,17 @@
+[
+  {
+    "modid": "chunk-load-log",
+    "name": "Chunk Load Log",
+    "description": "log chunk loading and the cause",
+    "version": "0.1",
+    "mcversion": "1.7.10",
+    "url": "",
+    "updateUrl": "",
+    "authorList": ["cleverca22"],
+    "credits": "",
+    "logoFile": "",
+    "screenshots": [],
+    "parent":"",
+    "dependencies": []
+  }
+]
